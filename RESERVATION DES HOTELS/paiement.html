@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement - MAJESTIC HOTEL</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MAJESTIC HOTEL</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="chambre.html">Chambre</a></li>
+                <li> <a href="paiement.html">Paiement</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TITRE -->
+    <section class="page-title">
+        <h1>Paiement</h1>
+        <p>Finalisez votre réservation.</p>
+    </section>
+
+    <!-- FORMULAIRE -->
+    <section class="reservation-section">
+
+        <form class="reservation-form">
+
+            <div class="form-group">
+                <label>Nom du Client</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Montant (DH)</label>
+                <input type="number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Type de Paiement</label>
+
+                <select required>
+                    <option>Choisir</option>
+                    <option>Carte Bancaire</option>
+                    <option>Espèces</option>
+                    <option>Virement Bancaire</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Référence Paiement</label>
+                <input type="text">
+            </div>
+
+            <button type="submit" class="btn-reserver">
+                Confirmer le Paiement
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>MAJESTIC HOTEL</h3>
+
+        <p>📍 Sale, Maroc</p>
+        <p>📞 05 23 00 45 00</p>
+        <p>✉ contact@majestichotel.com</p>
+
+        <p class="copyright">
+            © 2026 MAJESTIC HOTEL
+        </p>
+    </footer>
+
+</body>
+
+</html>
